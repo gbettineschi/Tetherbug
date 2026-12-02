@@ -31,6 +31,6 @@ swiftc -target "$(uname -m)-apple-macos14.0" "$here/Sources/Protocol.swift" "$he
   "$here/Sources/SystemPowerMonitor.swift" "$here/Sources/BluetoothCallbacks.swift" \
   "$here/Tests/PowerActivityTests.swift" "$here/Tests/MenuBarTests.swift" "$here/Tests/BluetoothRecoveryTests.swift" \
   "$here/Sources/PreferredWifiPresence.swift" "$here/Sources/MacWifi.swift" "$here/Sources/WifiPreferencesView.swift" \
-  "$here/Sources/WifiPreferenceControl.swift" "$here/Sources/WifiJoinProbePolicy.swift" \
-  "$here/Tests/PreferredWifiPresenceTests.swift" "$here/Tests/WifiAccessTests.swift" "$here/Tests/WifiPreferenceTests.swift" "$here/Tests/WifiJoinProbePolicyTests.swift" "$here/Tests/main.swift" -o "$work/tests"
+  "$here/Sources/WifiPreferenceControl.swift" \
+  "$here/Tests/PreferredWifiPresenceTests.swift" "$here/Tests/WifiAccessTests.swift" "$here/Tests/WifiPreferenceTests.swift" "$here/Tests/main.swift" -o "$work/tests"
 "$work/tests"

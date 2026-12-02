@@ -55,8 +55,6 @@ func cli(_ command: String, json: Bool) -> Never {
 
 let args = CommandLine.arguments.dropFirst()
 switch args.first {
-case "wifi-join-probe":
-    WifiJoinProbe.run(Array(args.dropFirst()))
 case "agent":
     Agent().run()
 case "status", "enable", "disable", "watch":
