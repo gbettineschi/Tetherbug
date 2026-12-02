@@ -28,3 +28,8 @@ The diagnostic command was removed from the branch after the experiment; its exa
 A reliable automatic switch remains **unproven**. Public CoreWLAN demonstrably reached native 802.1X; this failed EPFL session does not decide whether it can be reliable on a functioning target. The next valid comparison requires a network that the native selector can successfully join, or investigation of the EPFL session before further handover work. App semantics/UI remain postponed at the user's request.
 
 Private local evidence: the directory recorded in `/tmp/tetherbug-current-switch-probe.txt` contains `trial.jsonl`, `result.json`, `system-network.log`, native-stage reports and `final-restoration.json`. Additional native control evidence is `/tmp/tetherbug-joinprobe-native-control.log`. Neither raw system logs nor network/device identifiers are published in this document.
+
+
+## Scoped home-network comparison, 2 December
+
+The user requested a new trial while on the working home network. The diagnostic now supports one explicit personal-network association per invocation, with exact home/paired-phone identities. A scoped home credential is obtained before any departure and retained only in a private local file; the paired phone provides its existing hotspot credential. Neither is logged or included in build inputs. Six policy cases cover disconnected recovery, unknown initial/external networks and ambiguous identities. In particular, restore-home and restore-hotspot no longer require a current SSID. Normal agent/menu behavior is unchanged. No product handover policy, Android update, merge or release is part of the experiment.
